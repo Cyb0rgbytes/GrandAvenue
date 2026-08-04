@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# OS / editor cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build / temp scratch
+dist/
+build/
+.cache/
+tmp/
+temp/
+*.tmp
+
+# Local env
+.env
+.env.local
+.env.*.local
+
+# Local agent/tooling config (machine-specific, not project config)
+.claude/
+
+# Note: media/ and Assets/Public/ ARE committed on purpose.
+# Assets/Public/ holds the original source files (incl. the 31 MB animated WebP)
+# so that tools/build-hero.mjs can regenerate the hero video from a fresh clone.

@@ -1,0 +1,27 @@
+# Normalise text files to LF in the repository, checkout native on Windows.
+* text=auto
+
+# Explicit text types
+*.html   text
+*.css    text
+*.js     text
+*.mjs    text
+*.json   text
+*.md     text
+*.svg    text
+
+# Binary — never apply line-ending conversion (it would corrupt these).
+*.webp   binary
+*.avif   binary
+*.jpg    binary
+*.jpeg   binary
+*.png    binary
+*.gif    binary
+*.ico    binary
+*.mp4    binary
+*.webm   binary
+*.mov    binary
+*.woff   binary
+*.woff2  binary
+*.ttf    binary
+*.otf    binary
